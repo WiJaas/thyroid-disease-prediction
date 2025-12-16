@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (optional if dataset is large)
+data/raw/*.csv
+
+# OS
+.DS_Store
